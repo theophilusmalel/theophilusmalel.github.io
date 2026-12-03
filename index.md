@@ -141,3 +141,14 @@ A results-driven professional with strong problem-solving skills, analytical thi
 - ✅ Lead Engineer – MPLSoLTE  
 
 ---
+
+
+## Key Projects
+
+### 1. Kali Linux Security Lab
+* **What I did:** Built a pre-configured Kali Linux virtual machine environment for penetration testing and vulnerability assessments.
+* **View Code:** [GitHub Repository](https://github.com)
+
+### 2. MICROSOFT PROJECTS
+* **What I did:** Briefly explain what you built or fixed (e.g., Configured FortiGate firewall policies, VPN tunnels, and VLAN segmentation).
+* **Tools used:** FortiGate, IPSec VPN, VLANs
